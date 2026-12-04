@@ -9,7 +9,7 @@
 - Terraform bootstrap/runtime stacks, state configuration and mocked infrastructure tests.
 - GitHub CI, manual OIDC image publication/deployment and image rollback workflows.
 - CloudWatch logs, dashboard and alarm configuration.
-- Screenshots, evidence guide, employer review, case study, interview notes and teardown guidance.
+- Screenshots, evidence guide, case study and teardown guidance.
 
 ## Account-dependent validation
 

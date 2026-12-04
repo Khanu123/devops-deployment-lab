@@ -10,7 +10,7 @@ A practical DevOps / DevSecOps portfolio project by **Umar Khan Muhammad**. This
 
 ![Local application preview](docs/screenshots/dashboard-desktop.png)
 
-## Employer review
+## At a glance
 
 | Skill | Concrete evidence |
 | --- | --- |
@@ -22,7 +22,7 @@ A practical DevOps / DevSecOps portfolio project by **Umar Khan Muhammad**. This
 | Release recovery | Real process drill, Docker failed-candidate drill, immutable image rollback workflow |
 | Operational judgement | [Runbook](docs/runbook.md), [security tradeoffs](docs/security.md), [costs and teardown](docs/costs-and-cleanup.md) |
 
-Start with the [case study](docs/case-study.md), [latest CI run](https://github.com/Khanu123/devops-deployment-lab/actions), and [interview notes](INTERVIEW_NOTES.md).
+Start with the [case study](docs/case-study.md) and the [latest CI run](https://github.com/Khanu123/devops-deployment-lab/actions).
 
 ## Run locally without installing packages
 
