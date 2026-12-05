@@ -2,6 +2,10 @@ FROM python:3.13-slim-bookworm
 ARG APP_VERSION=local
 ENV APP_VERSION=${APP_VERSION} APP_HOST=0.0.0.0 APP_PORT=8080 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
+# Apply Debian security updates so the image ships with every available fix.
+RUN apt-get update \
+    && apt-get upgrade -y --no-install-recommends \
+    && rm -rf /var/lib/apt/lists/*
 # No third-party Python runtime dependencies are used. Remove installer tooling
 # and bundled dependencies so they are not shipped in the runtime image.
 RUN python -m pip uninstall --yes pip setuptools wheel \
