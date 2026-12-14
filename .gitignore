@@ -13,3 +13,5 @@ reports/ci-first-run/
 output/
 .cache/
 trivy_envs.txt
+*.egg-info/
+.pytest_cache/

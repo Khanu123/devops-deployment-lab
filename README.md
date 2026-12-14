@@ -3,24 +3,13 @@
 [![Verify DevOps lab](https://github.com/Khanu123/devops-deployment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/devops-deployment-lab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Stack](https://img.shields.io/badge/Docker-Terraform-AWS-70e5c5)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-A practical DevOps / DevSecOps portfolio project by **Umar Khan Muhammad**. This lab takes the triage logic from my [Sentinel SOC Dashboard](https://github.com/Khanu123/sentinel-soc-dashboard), serves a read-only web application, packages it in Docker, and provides AWS infrastructure, delivery pipelines, monitoring, and recovery procedures.
+A DevSecOps lab that takes the triage logic from my [Sentinel SOC Dashboard](https://github.com/Khanu123/sentinel-soc-dashboard), serves a read-only web application, packages it in Docker, and provides AWS infrastructure, delivery pipelines, monitoring, and recovery procedures.
 
 **Status:** Application and repository implementation complete. Local tests and recovery evidence are included; GitHub Actions verifies Linux containers and Terraform. AWS deployment is account-dependent and has **not** been performed or claimed. See [validation evidence](docs/validation.md).
 
 ![Local application preview](docs/screenshots/dashboard-desktop.png)
-
-## At a glance
-
-| Skill | Concrete evidence |
-| --- | --- |
-| Linux and containers | Non-root container, read-only filesystem, dropped capabilities, health check, Compose resource limits |
-| CI/CD | Tested builds, image and secret scans, retained run artifacts, manual AWS publishing/deployment |
-| Infrastructure as code | Two Terraform roots, locked AWS provider, mock infrastructure tests, encrypted/versioned S3 state |
-| AWS and IAM | ECR, ECS Fargate, ALB, VPC, restricted ingress, scoped execution role, GitHub OIDC |
-| Observability | Structured request logs, Prometheus metrics, CloudWatch dashboard and alarms |
-| Release recovery | Real process drill, Docker failed-candidate drill, immutable image rollback workflow |
-| Operational judgement | [Runbook](docs/runbook.md), [security tradeoffs](docs/security.md), [costs and teardown](docs/costs-and-cleanup.md) |
 
 Start with the [case study](docs/case-study.md) and the [latest CI run](https://github.com/Khanu123/devops-deployment-lab/actions).
 
